@@ -13,5 +13,5 @@ flask-cors>=4.0.0
 
 # Utilities
 pyyaml>=6.0.1
-python-dateutil>=2.8.2
+python-dateutil>=3.0.0
 colorama>=0.4.6
